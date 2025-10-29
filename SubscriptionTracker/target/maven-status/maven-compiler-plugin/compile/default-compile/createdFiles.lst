@@ -1,0 +1,11 @@
+com\example\LoginScreen.class
+com\example\Settings.class
+com\example\AlertView.class
+com\example\ViewSubscriptionsView$1.class
+com\example\DBOperations.class
+com\example\DashboardView.class
+com\example\AddSubscriptionView.class
+com\example\AnalyzeView.class
+com\example\Subscription.class
+com\example\ViewSubscriptionsView.class
+com\example\DBUtil.class
